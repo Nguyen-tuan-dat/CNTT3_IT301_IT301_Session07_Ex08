@@ -122,7 +122,7 @@ Danh sách gồm `ZM001`, `ZM002`, `ZM003`. Cột "current trước" và "curren
 sau" ghi mã bài; `None` nghĩa là chưa có bài đang phát.
 
   ---------------------------------------------------------------------------------------------------------
-  Thao tác                    current trước     current sau       Thông báo trả về
+  Thao tác                   | current trước   |  current sau    |   Thông báo trả về
   --------------------------- ----------------- ----------------- -----------------------------------------
   `play_first()`              `None`            `ZM001`           `Đang phát: ZM001`
 
