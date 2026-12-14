@@ -121,16 +121,15 @@ Nếu danh sách có 3.000 bài, có thể phải duyệt gần 3.000 node.
 Danh sách gồm `ZM001`, `ZM002`, `ZM003`. Cột "current trước" và "current
 sau" ghi mã bài; `None` nghĩa là chưa có bài đang phát.
 
-| Thao tác | current trước | current sau  | Thông báo trả về |
-| `play_first()` | `None` | `ZM001` | `Đang phát: ZM001` |
-| `next_song()` | `ZM001` | `ZM002` | `Đang phát: ZM002` |
-| `prev_song()` | `ZM002` | `ZM001` | `Đang phát: ZM001` |
-| `prev_song()` | `ZM001` | `ZM001` | `Đã ở bài đầu, không thể lùi.` |
-| `next_song()` | `ZM001` | `ZM002` | `Đang phát: ZM002` |
-| `next_song()` | `ZM002` | `ZM003` | `Đang phát: ZM003` |
-| `next_song()` | `ZM003` | `ZM003` | `Đã ở bài cuối, không thể chuyển tiếp.` |
-| `next_song()` | `ZM003` | `ZM003` | `Đã ở bài cuối, không thể chuyển tiếp.` |
-| In bài đang phát | `ZM003` | `ZM003` | `Bài đang phát: ZM003` |
-| `new_player.next_song()` | `None` | `None` | `Chưa phát bài nào.` |
-| `new_player.play_first()` | `None` | `None` | `Danh sách phát đang trống.` |
-  (danh sách trống)                                               
+Thao tác	current trước	current sau	Thông báo trả về
+play_first()	None	ZM001	Đang phát: ZM001
+next_song()	ZM001	ZM002	Đang phát: ZM002
+prev_song()	ZM002	ZM001	Đang phát: ZM001
+prev_song()	ZM001	ZM001	Đã ở bài đầu, không thể lùi.
+next_song()	ZM001	ZM002	Đang phát: ZM002
+next_song()	ZM002	ZM003	Đang phát: ZM003
+next_song()	ZM003	ZM003	Đã ở bài cuối, không thể chuyển tiếp.
+next_song()	ZM003	ZM003	Đã ở bài cuối, không thể chuyển tiếp.
+In bài đang phát	ZM003	ZM003	Bài đang phát: ZM003
+new_player.next_song()	None	None	Chưa phát bài nào.
+new_player.play_first()	None	None	Danh sách phát đang trống.                                        
