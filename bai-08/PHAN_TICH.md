@@ -145,5 +145,5 @@ sau" ghi mã bài; `None` nghĩa là chưa có bài đang phát.
   `new_player.next_song()`    `None`            `None`            `Chưa phát bài nào.`
 
   `new_player.play_first()`   `None`            `None`            `Danh sách phát đang trống.`
-  (danh sách trống)                                               
+                                             
   ---------------------------------------------------------------------------------------------------------                                      
